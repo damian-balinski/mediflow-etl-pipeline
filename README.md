@@ -40,7 +40,7 @@ flowchart TD
 ```
 
 ## Project Structure
-
+```
 mediflow-etl/
 ├── config/
 │ ├── _init_.py
@@ -67,6 +67,7 @@ mediflow-etl/
 ├── main.py
 ├── README.md
 └── requirements.txt
+```
 
 ## Setup
 
@@ -110,12 +111,13 @@ python main.py --input data/raw/patients_sample.csv --output data/processed/pati
 Logs are written to both the console and `logs/pipeline.log`.
 
 **Example output:**
+```
 2026-02-26 22:00:01 - _main_ - INFO - [EXTRACT] Starting data extraction from data/raw/patients_sample.csv
 2026-02-26 22:00:01 - _main_ - INFO - [TRANSFORM] Starting data transformation
 2026-02-26 22:00:01 - _main_ - INFO - [VALIDATE] Starting data validation
 2026-02-26 22:00:01 - _main_ - INFO - [LOAD] Starting data loading to data/processed/patients_clean.csv
 2026-02-26 22:00:01 - _main_ - INFO - [SUCCESS] ETL pipeline completed successfully
-
+```
 
 ## Data Quality Checks
 
