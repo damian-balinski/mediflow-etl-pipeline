@@ -61,7 +61,6 @@ mediflow-etl/
 ├── tests/
 │ ├── _init_.py
 │ └── test_data_quality.py
-├── .env
 ├── .env.example
 ├── .gitignore
 ├── main.py
@@ -134,10 +133,10 @@ Thresholds are configurable in `config/config.py` under `QUALITY_THRESHOLDS`.
 
 ## Transformations Applied
 
-- **Strip whitespace** — removes leading/trailing spaces from all string fields
-- **Standardize gender** — maps `m`, `male`, `M`, `f`, `female`, `F` → `M` / `F`; unknown values → `None`
-- **Standardize date** — parses 7 date formats (e.g. `15/01/2024`, `2024-01-15`) and outputs `YYYY-MM-DD`
-- **Remove invalid age** — drops rows where age is non-numeric or outside 0–120
+- **Strip whitespace** - removes leading/trailing spaces from all string fields
+- **Standardize gender** - maps `m`, `male`, `M`, `f`, `female`, `F` → `M` / `F`; unknown values → `None`
+- **Standardize date** - parses 7 date formats (e.g. `15/01/2024`, `2024-01-15`) and outputs `YYYY-MM-DD`
+- **Remove invalid age** - drops rows where age is non-numeric or outside 0–120
 
 ## Running Tests
 
